@@ -14,6 +14,6 @@
 
 ### Week 3 (March 26 - April 1, 2018)
 
-- Updated tcp-opttions.h and tcp-options.cc files.
+- Updated tcp-opttins.h and tcp-options.cc files.
 - Added DCR option in tcp-variants-example.cc.
 - Working on tcp-socket-base.cc and tcp-socket-base.h files.
