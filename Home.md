@@ -12,7 +12,7 @@
 - Read the research paper for TCP DCR.
 - Studied the code for TCP DCR.
 
-### Week 2 (March 26 - April 1, 2018)
+### Week 3 (March 26 - April 1, 2018)
 
 - Updated tcp-opttions.h and tcp-options.cc files.
 - Added DCR option in tcp-variants-example.cc.
