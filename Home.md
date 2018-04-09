@@ -17,3 +17,6 @@
 - Updated tcp-opttins.h and tcp-options.cc files.
 - Added DCR option in tcp-variants-example.cc.
 - Working on tcp-socket-base.cc and tcp-socket-base.h files.
+
+### Week 4 (April 2 - 8, 2018)
+- Updated tcp-socket-base.cc and tcp-socket-base.h files.
