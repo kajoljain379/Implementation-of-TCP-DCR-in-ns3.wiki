@@ -20,3 +20,9 @@
 
 ### Week 4 (April 2 - 8, 2018)
 - Updated tcp-socket-base.cc and tcp-socket-base.h files.
+
+### Week 5 (April 9 - 15, 2018)
+- Update tcp-socket-base.cc
+- Add topology to test working of dcr in scratch/example_dcr2.cc
+- Update wifi-tcp.cc
+- Check result for dcr-enable and dcr-disable data transmission
